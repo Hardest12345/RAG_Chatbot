@@ -1,0 +1,73 @@
+2025-12-07 22:28:37,436 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 22:28:37,437 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 22:28:43,961 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-07 22:28:47,663 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-07 22:31:47,332 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 22:31:47,332 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 22:33:43,937 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 22:33:43,938 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 22:39:28,043 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 22:39:28,044 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 22:41:12,615 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 22:41:12,616 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 22:41:20,389 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-12-07 22:41:20,390 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-07 22:41:20,394 - werkzeug - INFO -  * Restarting with stat
+2025-12-07 22:41:28,766 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 22:41:28,767 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 22:41:37,390 - werkzeug - WARNING -  * Debugger is active!
+2025-12-07 22:41:37,410 - werkzeug - INFO -  * Debugger PIN: 538-002-762
+2025-12-07 22:41:37,635 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:41:37] "GET / HTTP/1.1" 200 -
+2025-12-07 22:41:40,490 - __main__ - INFO - Question: halo... | Confidence: 0.0 | Latency: 84.1ms
+2025-12-07 22:41:40,492 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:41:40] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:41:49,408 - __main__ - INFO - Question: cara membuat ktp... | Confidence: 0.7 | Latency: 50.5ms
+2025-12-07 22:41:49,409 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:41:49] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:41:52,418 - __main__ - INFO - Question: cara membuat ktp... | Confidence: 0.7 | Latency: 32.7ms
+2025-12-07 22:41:52,419 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:41:52] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:11,071 - __main__ - INFO - Question: cara membuat ktp baru... | Confidence: 0.767 | Latency: 46.1ms
+2025-12-07 22:42:11,073 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:11] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:15,158 - __main__ - INFO - Question: cara membuat ktp baru?... | Confidence: 0.771 | Latency: 48.0ms
+2025-12-07 22:42:15,159 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:15] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:22,942 - __main__ - INFO - Question: Cara membuat KTP baru?... | Confidence: 0.771 | Latency: 32.5ms
+2025-12-07 22:42:22,943 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:22] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:23,466 - __main__ - INFO - Question: Cara membuat KTP baru?... | Confidence: 0.771 | Latency: 38.2ms
+2025-12-07 22:42:23,467 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:23] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:23,664 - __main__ - INFO - Question: Cara membuat KTP baru?... | Confidence: 0.771 | Latency: 46.1ms
+2025-12-07 22:42:23,665 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:23] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:23,878 - __main__ - INFO - Question: Cara membuat KTP baru?... | Confidence: 0.771 | Latency: 33.8ms
+2025-12-07 22:42:23,879 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:23] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:24,095 - __main__ - INFO - Question: Cara membuat KTP baru?... | Confidence: 0.771 | Latency: 31.9ms
+2025-12-07 22:42:24,097 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:24] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:24,377 - __main__ - INFO - Question: Cara membuat KTP baru?... | Confidence: 0.771 | Latency: 30.9ms
+2025-12-07 22:42:24,378 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:24] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:42:48,286 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:48] "GET / HTTP/1.1" 200 -
+2025-12-07 22:42:50,270 - __main__ - INFO - Question: halo... | Confidence: 0.0 | Latency: 36.0ms
+2025-12-07 22:42:50,271 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:42:50] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:44:03,509 - __main__ - INFO - Question: cara membuat Kartu keluarga... | Confidence: 0.558 | Latency: 43.8ms
+2025-12-07 22:44:03,511 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:44:03] "POST /ask HTTP/1.1" 200 -
+2025-12-07 22:44:13,602 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 22:44:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-07 23:09:01,813 - werkzeug - INFO -  * Detected change in 'C:\\project\\Chatbot\\app.py', reloading
+2025-12-07 23:09:02,720 - werkzeug - INFO -  * Restarting with stat
+2025-12-07 23:09:10,949 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 23:09:10,949 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 23:09:17,712 - werkzeug - WARNING -  * Debugger is active!
+2025-12-07 23:09:17,719 - werkzeug - INFO -  * Debugger PIN: 538-002-762
+2025-12-07 23:09:31,228 - __main__ - INFO - Processing question: cara membuat Kartu keluarga
+2025-12-07 23:09:31,297 - __main__ - INFO - Found 10 contexts with scores: [0.6138163805007935, 0.5878325700759888, 0.5633106231689453]
+2025-12-07 23:10:05,901 - __main__ - INFO - Response ready: 870 chars, confidence: 0.704
+2025-12-07 23:10:05,903 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:05] "POST /ask HTTP/1.1" 200 -
+2025-12-07 23:12:02,510 - werkzeug - INFO -  * Detected change in 'C:\\project\\Chatbot\\app.py', reloading
+2025-12-07 23:12:03,521 - werkzeug - INFO -  * Restarting with stat
+2025-12-07 23:12:11,466 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-07 23:12:11,467 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-07 23:12:18,115 - werkzeug - WARNING -  * Debugger is active!
+2025-12-07 23:12:18,122 - werkzeug - INFO -  * Debugger PIN: 538-002-762
+2025-12-07 23:12:22,164 - werkzeug - INFO -  * Detected change in 'C:\\project\\Chatbot\\app.py', reloading
+2025-12-07 23:12:23,047 - werkzeug - INFO -  * Restarting with stat
+2025-12-07 23:27:14,282 - werkzeug - INFO -  * Restarting with stat
+2025-12-07 23:30:22,727 - werkzeug - INFO -  * Restarting with stat
+2025-12-08 00:05:27,466 - werkzeug - INFO -  * Restarting with stat
+2025-12-08 00:06:30,510 - werkzeug - INFO -  * Restarting with stat
+2025-12-08 00:09:58,656 - werkzeug - INFO -  * Restarting with stat
+2025-12-08 00:10:47,407 - werkzeug - INFO -  * Restarting with stat

@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "total_queries": 4,
+    "successful_queries": 4,
+    "failed_queries": 0,
+    "avg_em_score": 0.45825,
+    "avg_f1_score": 0.08125,
+    "avg_bert_f1": 0.0,
+    "avg_attribution_precision": 0.1665,
+    "avg_attribution_recall": 0.5,
+    "avg_confidence": 0.7217499999999999,
+    "avg_hallucination_risk": 0.0,
+    "avg_latency_ms": 18568.815000000002,
+    "p95_latency_ms": 29732.263000000003,
+    "p99_latency_ms": 29856.1006
+  },
+  "by_answer_type": {
+    "structured": {
+      "count": 2,
+      "avg_em": 0.1665,
+      "avg_f1": 0.009,
+      "avg_confidence": 0.629,
+      "avg_hallucination_risk": 0.0
+    },
+    "generated": {
+      "count": 2,
+      "avg_em": 0.75,
+      "avg_f1": 0.1535,
+      "avg_confidence": 0.8145,
+      "avg_hallucination_risk": 0.0
+    }
+  },
+  "by_question_type": {
+    "procedure": {
+      "count": 2,
+      "avg_em": 0.5,
+      "avg_f1": 0.111,
+      "avg_bert_f1": 0.0
+    },
+    "requirement": {
+      "count": 2,
+      "avg_em": 0.4165,
+      "avg_f1": 0.051500000000000004,
+      "avg_bert_f1": 0.0
+    }
+  },
+  "detailed_results": [
+    {
+      "question": "Cara membuat KTP baru?",
+      "question_type": "procedure",
+      "answer": "**TATA CARA / PROSEDUR:**\n\n**Dinas menerbitkan KTP-el Baru.**\n1. Penduduk melampirkan fotokopi KK; dan\n2. Penduduk mengisi F-1.02;\n\n**Fotokopi KTP-el; dan**\n1. Penerbitan Kartu Keluarga Karena Hilang/Rusak\n\n**Penerbitan Kartu Keluarga Baru Karena Pisah KK Dalam 1 (Satu) Alamat**\n1. Penduduk mengisi F-1.02;\n2. Penduduk melampirkan fotokopi buku nikah atau akta perceraian (jika disebabkan pernikahan atau perceraian);\n3. Penduduk melampirkan KK lama; dan\n4. Dinas menerbitkan KK Baru.\n5. a. Untuk pelayanan online/Daring, persyaratan yang discan/difoto untuk diunggah harus aslinya; dan\n6. b. Penduduk belum menikah dapat pisah KK dalam 1 (satu) alamat jika berumur sekurang-kurangnya 17 tahun\n\n**Penerbitan KTP-el Baru karena Pindah, Perubahan Data, Rusak dan Hilang Untuk WNI**\n1. Penduduk mengisi F-1.02;\n2. 1) SKP (jika permohonan karena pindah datang antar Kab/Kota/Provinsi);\n3. 2) KTP-el dan fotokopi surat keterangan/bukti perubahan peristiwa kependudukan dan peristiwa penting (jika perubahan data);\n4. 3) KTP-el rusak (jika KTP-el rusak); dan\n5. 4) Surat kehilangan dari kepolisian (jika permohonan karena hilang).\n6. Dinas menarik KTP-el lama (jika perubahan data).\n7. Dinas menerbitkan KTP-el Baru.\n8. Dinas memusnahkan KTP-el lama.\n\n**PERSYARATAN YANG DIPERLUKAN:**\n- SKP (jika terjadi pindah datang);\n- Berumur sekurang-kurangnya 17 (tujuh belas) tahun atau sudah kawin atau pernah kawin yang dibuktikan dengan kepemilikan KTP-el.\n- KTP-el lama dan surat keterangan/bukti perubahan peristiwa kependudukan dan Peristiwa Penting (jika terjadi perubahan data);\n- Fotokopi KK lama; dan\n- Surat kehilangan dari kepolisisan (jika KTP-el hilang).\n- KTP-el rusak (jika KTP-el rusak); dan\n\n**DASAR HUKUM:**\n- (Pasal 10 ayat (4) Permendagri 108/2019)\n- (Pasal 15 Perpres 96/2018)\n",
+      "answer_type": "structured",
+      "confidence": 0.642,
+      "hallucination_risk": 0.0,
+      "em_score": 0.0,
+      "f1_score": 0.0,
+      "bert_f1": 0.0,
+      "attribution_precision": 0.0,
+      "attribution_recall": 0.0,
+      "latency_ms": 5501.13,
+      "num_citations": 5
+    },
+    {
+      "question": "Apa saja syarat membuat KTP?",
+      "question_type": "requirement",
+      "answer": "**PERSYARATAN YANG DIPERLUKAN:**\n\n**Penerbitan KTP-el Baru Untuk WNI**\n- Dinas menerbitkan KTP-el Baru.\n\n**Penerbitan KTP-el Baru karena Pindah, Perubahan Data, Rusak dan Hilang Untuk WNI**\n- SKP (jika terjadi pindah datang);\n- KTP-el lama dan surat keterangan/bukti perubahan peristiwa kependudukan dan Peristiwa Penting (jika terjadi perubahan data);\n- KTP-el rusak (jika KTP-el rusak); dan\n- Surat kehilangan dari kepolisisan (jika KTP-el hilang).\n\n**Penerbitan Kartu Keluarga Karena Hilang/Rusak**\n- Surat keterangan hilang dari kepolisian atau KK yang rusak;\n- Fotokopi kartu izin tinggal tetap (untuk OA).\n\n**Penerbitan Kartu Keluarga Baru Karena Membentuk Keluarga Baru**\n- Fotokopi buku nikah/kutipan akta perkawinan atau kutipan akta perceraian;\n- SPTJM perkawinan / perceraian belum tercatat (F-1.05), jika tidak dapat melampirkan kutipan akta perkawinan atau perceraian.\n\n**Penerbitan Kartu Keluarga Baru Karena Pisah KK Dalam 1 (Satu) Alamat**\n- Fotokopi KK lama; dan\n- Berumur sekurang-kurangnya 17 (tujuh belas) tahun atau sudah kawin atau pernah kawin yang dibuktikan dengan kepemilikan KTP-el.\n\n**Penerbitan Kartu Keluarga Karena Perubahan Data**\n- KK lama; dan\n- Fotokopi surat keterangan/bukti perubahan Peristiwa Kependudukan (cth: Paspor, SKPWNI) dan Peristiwa Penting.\n- Peristiwa kependudukan yang dimaksud adalah pindah penduduk dalam NKRI atau antar negara.\n\n**PROSEDUR SINGKAT:**\n1. Penduduk mengisi F-1.02;\n2. 1) SKP (jika permohonan karena pindah datang antar Kab/Kota/Provinsi);\n3. 2) KTP-el dan fotokopi surat keterangan/bukti perubahan peristiwa kependudukan dan peristiwa penting (jika perubahan data);\n",
+      "answer_type": "structured",
+      "confidence": 0.616,
+      "hallucination_risk": 0.0,
+      "em_score": 0.333,
+      "f1_score": 0.018,
+      "bert_f1": 0.0,
+      "attribution_precision": 0.0,
+      "attribution_recall": 0.0,
+      "latency_ms": 28855.08,
+      "num_citations": 5
+    },
+    {
+      "question": "Dokumen apa yang diperlukan untuk pencatatan biodata WNI?",
+      "question_type": "requirement",
+      "answer": "Dalam Wilayah NKRI - Surat pengantar (asli) dari rukun tetangga and rukun warga atau yang disebut dengan nama lain; - Fotokopi dokumen atau bukti Peristiwa Kependudukan dan Peristiwa Penting; - Fotokopi bukti pendidikan terakhir. (Pasal 4 Perpres 96/2018) Dokumen diskominfo_003: Pencatatan Biodata WNI Dalam Wilayah NKRI - Surat pengantar (asli) dari rukun tetangga and rukun warga atau yang disebut dengan nama lain; - Fotokopi dokumen atau bukti Peristiwa Kependudukan dan Peristiwa Penting; - Fotokopi bukti pendidikan terakhir. (Pasal 4 Perpres 96/2018) Dokumen diskominfo_003: 1. OA mengisi F-1.01; 2. OA menyerahkan fotokopi dokumen perjalanan (pa",
+      "answer_type": "generated",
+      "confidence": 0.861,
+      "hallucination_risk": 0.0,
+      "em_score": 0.5,
+      "f1_score": 0.085,
+      "bert_f1": 0.0,
+      "attribution_precision": 0.333,
+      "attribution_recall": 1.0,
+      "latency_ms": 29887.06,
+      "num_citations": 5
+    },
+    {
+      "question": "Bagaimana prosedur pencatatan biodata?",
+      "question_type": "procedure",
+      "answer": "Dokumen diskominfo_003: 1. OA mengisi F-1.01; 2. OA menyerahkan fotokopi dokumen perjalanan (paspor); 3. OA menyerahkan fotokopi KITAS atau KITAP; dan 4. Dinas menerbitkan Biodata. Jika diminta OA, Dinas memberikan Biodata.",
+      "answer_type": "generated",
+      "confidence": 0.768,
+      "hallucination_risk": 0.0,
+      "em_score": 1.0,
+      "f1_score": 0.222,
+      "bert_f1": 0.0,
+      "attribution_precision": 0.333,
+      "attribution_recall": 1.0,
+      "latency_ms": 10031.99,
+      "num_citations": 5
+    }
+  ]
+}

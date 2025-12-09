@@ -1,0 +1,19 @@
+2025-12-08 23:23:08,811 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-08 23:23:08,812 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-08 23:23:16,834 - __main__ - INFO - Generation model loaded successfully
+2025-12-08 23:23:17,334 - werkzeug - WARNING -  * Debugger is active!
+2025-12-08 23:23:17,341 - werkzeug - INFO -  * Debugger PIN: 538-002-762
+2025-12-08 23:23:33,481 - werkzeug - INFO -  * Detected change in 'C:\\project\\Chatbot\\evaluate_rag.py', reloading
+2025-12-08 23:23:53,248 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-08 23:23:53,249 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-08 23:23:59,743 - __main__ - INFO - Generation model loaded successfully
+2025-12-08 23:24:00,200 - werkzeug - WARNING -  * Debugger is active!
+2025-12-08 23:24:00,206 - werkzeug - INFO -  * Debugger PIN: 538-002-762
+2025-12-08 23:25:39,963 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 23:25:39] "GET / HTTP/1.1" 200 -
+2025-12-08 23:26:19,140 - __main__ - WARNING - High hallucination risk detected: 1.00, falling back to structured
+2025-12-08 23:26:19,142 - __main__ - INFO - Query: {"timestamp": "2025-12-08T23:26:19.142579", "question": "cara membuat ktp", "answer_type": "structured", "confidence": 0.612, "hallucination_risk": 0.0, "num_citations": 10, "latency_ms": 31923.08}
+2025-12-08 23:26:19,143 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 23:26:19] "POST /ask HTTP/1.1" 200 -
+2025-12-08 23:30:35,972 - __main__ - WARNING - High hallucination risk detected: 0.85, falling back to structured
+2025-12-08 23:30:35,973 - __main__ - INFO - Query: {"timestamp": "2025-12-08T23:30:35.973192", "question": "cara membuat ktp baru", "answer_type": "structured", "confidence": 0.645, "hallucination_risk": 0.0, "num_citations": 10, "latency_ms": 36186.79}
+2025-12-08 23:30:35,974 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 23:30:35] "POST /ask HTTP/1.1" 200 -
+2025-12-08 23:32:13,472 - werkzeug - INFO -  * Detected change in 'C:\\project\\Chatbot\\app.py', reloading

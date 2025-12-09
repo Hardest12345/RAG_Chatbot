@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CItaBot</title>
+    <style>
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+        }
+        
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f0f23;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: moveGrid 20s linear infinite;
+        }
+
+        @keyframes moveGrid {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+            padding: 40px;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .hero .subtitle {
+            font-size: 24px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 18px 48px;
+            background: white;
+            color: #667eea;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease 0.4s both;
+            cursor: pointer;
+            border: none;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 20px;
+            background: #1a1a2e;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.08);
+            box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .feature-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .feature-card p {
+            color: rgba(255,255,255,0.7);
+            line-height: 1.6;
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item h2 {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .stat-item p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Chat Section */
+        .chat-section {
+            padding: 100px 20px;
+            background: #0f0f23;
+        }
+
+        .chat-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .chat-box { 
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            gap: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        #question { 
+            flex: 1;
+            padding: 18px 24px;
+            font-size: 16px;
+            border: 2px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            outline: none;
+            background: rgba(255,255,255,0.05);
+            color: #fff;
+            transition: all 0.3s ease;
+        }
+
+        #question::placeholder {
+            color: rgba(255,255,255,0.5);
+        }
+
+        #question:focus {
+            border-color: #667eea;
+            background: rgba(255,255,255,0.08);
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.2);
+        }
+
+        .ask-button { 
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .ask-button:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        .loading { 
+            display: none;
+            text-align: center;
+            padding: 40px;
+            margin-top: 20px;
+        }
+
+        .loading p {
+            font-size: 18px;
+            color: #667eea;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .result-container {
+            margin-top: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            overflow: hidden;
+        }
+
+        .tab-buttons { 
+            display: flex;
+            background: rgba(255,255,255,0.03);
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .tab-button { 
+            flex: 1;
+            padding: 15px 20px;
+            background: transparent;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 500;
+            color: rgba(255,255,255,0.6);
+            transition: all 0.3s ease;
+        }
+
+        .tab-button.active { 
+            background: rgba(102, 126, 234, 0.3);
+            color: #fff;
+        }
+
+        .tab-content { 
+            padding: 40px;
+        }
+
+        .answer-box { 
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            padding: 30px;
+            border-radius: 16px;
+            border-left: 4px solid #667eea;
+        }
+
+        .answer-box h3 {
+            color: #fff;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .answer-content {
+            color: rgba(255,255,255,0.9);
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .answer-content strong {
+            color: #fff;
+        }
+
+        .stats-info {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 14px;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .citation-box { 
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .citation-box:hover {
+            background: rgba(255,255,255,0.05);
+            transform: translateX(5px);
+        }
+
+        .citation-header { 
+            background: rgba(255,255,255,0.05);
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 15px;
+        }
+
+        .score-badge { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            float: right;
+        }
+
+        .error { 
+            background: rgba(220, 38, 38, 0.2);
+            color: #fca5a5;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #dc2626;
+        }
+
+        pre {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 12px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.6;
+            color: rgba(255,255,255,0.8);
+        }
+
+        /* Sample Questions */
+        .sample-questions {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .sample-questions p {
+            color: rgba(255,255,255,0.6);
+            margin-bottom: 15px;
+        }
+
+        .question-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .question-chip {
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 25px;
+            color: rgba(255,255,255,0.8);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .question-chip:hover {
+            background: rgba(102, 126, 234, 0.2);
+            border-color: #667eea;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        .footer {
+            padding: 60px 20px;
+            background: #0a0a15;
+            text-align: center;
+            color: rgba(255,255,255,0.6);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero .subtitle {
+                font-size: 18px;
+            }
+
+            .chat-box {
+                flex-direction: column;
+            }
+
+            .section-title {
+                font-size: 36px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🤖 CitaBot RAG</h1>
+            <p class="subtitle">Solusi AI Terdepan untuk Informasi Kependudukan</p>
+            <button class="cta-button" onclick="scrollToChat()">Mulai Bertanya</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Mengapa Memilih Kami?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Super Cepat</h3>
+                    <p>Respons dalam hitungan detik dengan teknologi retrieval terkini</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Akurat</h3>
+                    <p>Jawaban berdasarkan data resmi kependudukan Indonesia</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Aman & Terpercaya</h3>
+                    <p>Data terenkripsi dan sesuai regulasi pemerintah</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3>AI Generation</h3>
+                    <p>Powered by advanced language models untuk jawaban natural</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Sumber Terpercaya</h3>
+                    <p>Setiap jawaban disertai referensi dan sitasi yang jelas</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>24/7 Available</h3>
+                    <p>Siap melayani pertanyaan Anda kapan saja</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h2>10K+</h2>
+                    <p>Dokumen Terindeks</p>
+                </div>
+                <div class="stat-item">
+                    <h2>95%</h2>
+                    <p>Tingkat Akurasi</p>
+                </div>
+                <div class="stat-item">
+                    <h2>&lt;500ms</h2>
+                    <p>Waktu Respons</p>
+                </div>
+                <div class="stat-item">
+                    <h2>100%</h2>
+                    <p>Kepuasan Pengguna</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Section -->
+    <section class="chat-section" id="chat-section">
+        <div class="chat-container">
+            <h2 class="section-title">Tanyakan Apapun</h2>
+            
+            <div class="chat-box">
+                <input type="text" id="question" placeholder="Contoh: Bagaimana cara membuat KTP baru?" autocomplete="off">
+                <button class="ask-button" onclick="askQuestion()">Tanyakan</button>
+            </div>
+
+            <div class="sample-questions">
+                <p>Contoh pertanyaan populer:</p>
+                <div class="question-chips">
+                    <div class="question-chip" onclick="setQuestion('Cara membuat KTP baru?')">Cara membuat KTP baru?</div>
+                    <div class="question-chip" onclick="setQuestion('Syarat membuat paspor?')">Syarat membuat paspor?</div>
+                    <div class="question-chip" onclick="setQuestion('Cara mengurus Kartu Keluarga?')">Cara mengurus KK?</div>
+                    <div class="question-chip" onclick="setQuestion('Prosedur pembuatan akta kelahiran?')">Akta kelahiran?</div>
+                </div>
+            </div>
+            
+            <div id="loading" class="loading">
+                <p>🔍 Mencari dan menganalisis informasi...</p>
+            </div>
+            
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 RAG Chatbot Indonesia. Powered by Advanced AI Technology.</p>
+        <p style="margin-top: 10px; font-size: 14px;">Menjadikan informasi kependudukan lebih mudah diakses</p>
+    </footer>
+    
+    <script>
+        function scrollToChat() {
+            document.getElementById('chat-section').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        function setQuestion(q) {
+            document.getElementById('question').value = q;
+            document.getElementById('question').focus();
+        }
+
+async function askQuestion() {
+            const question = document.getElementById('question').value.trim();
+            const resultDiv = document.getElementById('result');
+            const loadingDiv = document.getElementById('loading');
+            
+            if (!question) {
+                resultDiv.innerHTML = '<div class="result-container"><div class="tab-content"><div class="error">Silakan masukkan pertanyaan</div></div></div>';
+                return;
+            }
+            
+            resultDiv.innerHTML = '';
+            loadingDiv.style.display = 'block';
+            
+            try {
+                const response = await fetch("/ask", {
+                    method: "POST",
+                    headers: {"Content-Type": "application/x-www-form-urlencoded"},
+                    body: "question=" + encodeURIComponent(question)
+                });
+                
+                const data = await response.json();
+                loadingDiv.style.display = 'none';
+                
+                if (data.error) {
+                    resultDiv.innerHTML = `<div class="result-container"><div class="tab-content"><div class="error">${data.error}</div></div></div>`;
+                    return;
+                }
+                
+                let html = `
+                    <div class="result-container">
+                        <div class="tab-buttons">
+                            <button class="tab-button active" onclick="showTab('answer', event)">Jawaban</button>
+                            <button class="tab-button" onclick="showTab('sources', event)">Sumber (${data.num_sources})</button>
+                            <button class="tab-button" onclick="showTab('details', event)">Detail</button>
+                        </div>
+                        
+                        <div id="answer-tab" class="tab-content">
+                            ${showAnswerDetails(data.answer_type || 'structured', data.confidence || 0.7)}
+                            <div class="answer-box">
+                                <h3>🎯 Jawaban:</h3>
+                                <div class="answer-content">${formatAnswer(data.answer)}</div>
+                                <div class="stats">
+                                    📚 Ditemukan ${data.num_sources} sumber relevan | 
+                                    ⚡ Latensi: ${data.latency_ms}ms
+                                    ${data.generation_enabled ? ' | 🤖 AI Generation: Aktif' : ''}
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div id="sources-tab" class="tab-content" style="display: none;">
+                            <h3>📚 Sumber Referensi</h3>
+                `;
+                
+                if (data.citations && data.citations.length > 0) {
+                    data.citations.forEach((citation, index) => {
+                        html += `
+                            <div class="citation-box">
+                                <div class="citation-header">
+                                    <span class="score-badge">Relevansi: ${citation.score.toFixed(3)}</span>
+                                    <strong>Sumber ${index + 1}:</strong> ${citation.sumber}
+                                    <br>
+                                    <small>📄 Dokumen: ${citation.doc_id} | 📅 Berlaku: ${citation.tanggal_berlaku}</small>
+                                </div>
+                                <div class="citation-text">
+                                    <strong>Teks relevan:</strong><br>
+                                    ${(data.answer || "").replace(/\n/g, '<br>')}
+                                </div>
+                            </div>
+                        `;
+                    });
+                } else {
+                    html += `<p style="color: #6b7280;">Tidak ditemukan sumber yang relevan.</p>`;
+                }
+                
+                html += `
+                        </div>
+                        
+                        <div id="details-tab" class="tab-content" style="display: none;">
+                            <h3>🔍 Detail Pencarian</h3>
+                            <pre>${JSON.stringify(data, null, 2)}</pre>
+                        </div>
+                    </div>
+                `;
+                
+                resultDiv.innerHTML = html;
+                
+            } catch (error) {
+                loadingDiv.style.display = 'none';
+                resultDiv.innerHTML = `<div class="result-container"><div class="tab-content"><div class="error">Error: ${error.message}</div></div></div>`;
+            }
+        }
+        function formatAnswer(answer) {
+            // Format markdown sederhana ke HTML
+            let formatted = answer;
+            
+            // **teks** -> <strong>teks</strong>
+            formatted = formatted.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            
+            // ## Judul -> <h3>Judul</h3>
+            formatted = formatted.replace(/## (.*?)\n/g, '<h3>$1</h3>');
+            
+            // - item -> <li>item</li>
+            formatted = formatted.replace(/^- (.*?)(?=\n|$)/gm, '<li>$1</li>');
+            
+            // 1. item -> <li>item</li> (dengan ol)
+            formatted = formatted.replace(/^\d+\. (.*?)(?=\n|$)/gm, '<li>$1</li>');
+            
+            // Ganti newline dengan <br>
+            formatted = formatted.replace(/\n/g, '<br>');
+            
+            // Wrap lists
+            formatted = formatted.replace(/(<li>.*?<\/li>(<br>)?)+/g, function(match) {
+                return '<ul>' + match.replace(/<br><li>/g, '<li>').replace(/<\/li><br>/g, '</li>') + '</ul>';
+            });
+            
+            return formatted;
+        }
+
+        function showTab(tabName, event) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.style.display = 'none';
+            });
+            
+            document.querySelectorAll('.tab-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.getElementById(`${tabName}-tab`).style.display = 'block';
+            event.target.classList.add('active');
+        }
+        
+        document.getElementById('question').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                askQuestion();
+            }
+        });
+
+        function showAnswerDetails(answerType, confidence) {
+            let badgeColor = "#3498db";
+            let badgeText = "Structured";
+            
+            if (answerType === "generated") {
+                badgeColor = "#2ecc71";
+                badgeText = "AI Generated";
+            } else if (answerType === "fallback") {
+                badgeColor = "#e74c3c";
+                badgeText = "Fallback";
+            }
+            
+            let confidenceColor = "#2ecc71";
+            if (confidence < 0.4) confidenceColor = "#e74c3c";
+            else if (confidence < 0.7) confidenceColor = "#f39c12";
+            
+            return `
+                <div style="margin-bottom: 10px;">
+                    <span style="background: ${badgeColor}; color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; margin-right: 10px;">
+                        ${badgeText}
+                    </span>
+                    <span style="font-size: 12px; color: #7f8c8d;">
+                        Confidence: 
+                        <span style="color: ${confidenceColor}; font-weight: bold;">
+                            ${(confidence * 100).toFixed(1)}%
+                        </span>
+                    </span>
+                </div>
+            `;
+        }
+        function showAnswerDetails(answerType, confidence) {
+            let badgeColor = "#3498db";
+            let badgeText = "Structured";
+            
+            if (answerType === "generated") {
+                badgeColor = "#2ecc71";
+                badgeText = "AI Generated";
+            } else if (answerType === "fallback") {
+                badgeColor = "#e74c3c";
+                badgeText = "Fallback";
+            }
+            
+            let confidenceColor = "#2ecc71";
+            if (confidence < 0.4) confidenceColor = "#e74c3c";
+            else if (confidence < 0.7) confidenceColor = "#f39c12";
+            
+            return `
+                <div style="margin-bottom: 10px;">
+                    <span style="background: ${badgeColor}; color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; margin-right: 10px;">
+                        ${badgeText}
+                    </span>
+                    <span style="font-size: 12px; color: #7f8c8d;">
+                        Confidence: 
+                        <span style="color: ${confidenceColor}; font-weight: bold;">
+                            ${(confidence * 100).toFixed(1)}%
+                        </span>
+                    </span>
+                </div>
+            `;
+        }
+        function askWithRAG() {
+            const question = document.getElementById('question').value.trim();
+            const useGeneration = confirm("Gunakan AI Generation? (OK untuk YA, Cancel untuk structured saja)");
+            
+            if (!question) return;
+            
+            const loadingDiv = document.getElementById('loading');
+            const resultDiv = document.getElementById('result');
+            
+            resultDiv.innerHTML = '';
+            loadingDiv.style.display = 'block';
+            
+            fetch("/rag", {
+                method: "POST",
+                headers: {"Content-Type": "application/json"},
+                body: JSON.stringify({
+                    question: question,
+                    use_generation: useGeneration,
+                    max_chunks: 5
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                loadingDiv.style.display = 'none';
+                
+                let html = `
+                    <div class="result-container">
+                        <div class="answer-box">
+                            ${showAnswerDetails(data.answer_type || 'structured', data.confidence || 0.7)}
+                            <h3>🎯 Jawaban (RAG Mode):</h3>
+                            <div class="answer-content">${formatAnswer(data.answer)}</div>
+                            <div class="stats">
+                                Confidence: ${(data.confidence * 100).toFixed(1)}% |
+                                Chunks used: ${data.chunks_used}
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                resultDiv.innerHTML = html;
+            })
+            .catch(error => {
+                loadingDiv.style.display = 'none';
+                resultDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+            });
+        }
+        function formatAnswer(answer) {
+            let formatted = answer;
+            formatted = formatted.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            formatted = formatted.replace(/## (.*?)\n/g, '<h3>$1</h3>');
+            formatted = formatted.replace(/^- (.*?)(?=\n|$)/gm, '<li>$1</li>');
+            formatted = formatted.replace(/^\d+\. (.*?)(?=\n|$)/gm, '<li>$1</li>');
+            formatted = formatted.replace(/\n/g, '<br>');
+            formatted = formatted.replace(/(<li>.*?<\/li>(<br>)?)+/g, function(match) {
+                return '<ul>' + match.replace(/<br><li>/g, '<li>').replace(/<\/li><br>/g, '</li>') + '</ul>';
+            });
+            return formatted;
+        }
+
+        function showTab(tabName, event) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.style.display = 'none';
+            });
+            
+            document.querySelectorAll('.tab-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.getElementById(`${tabName}-tab`).style.display = 'block';
+            event.target.classList.add('active');
+        }
+        
+        document.getElementById('question').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                askQuestion();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+    "KTP": ["Kartu Tanda Penduduk", "KTP-el", "E-KTP", "KTP Elektronik"],
+    "KK": ["Kartu Keluarga"],
+    "WNI": ["Warga Negara Indonesia"],
+    "OA": ["Orang Asing"],
+    "NIK": ["Nomor Induk Kependudukan"],
+    "Dinas": ["Dinas Kependudukan dan Pencatatan Sipil", "Dukcapil", "Disdukcapil"],
+    "RT": ["Rukun Tetangga"],
+    "RW": ["Rukun Warga"],
+    "Paspor": ["Dokumen Perjalanan"],
+    "SPLP": ["Surat Perjalanan Laksana Paspor"],
+    "Biodata": ["Biodata Penduduk", "Data Diri"]
+}

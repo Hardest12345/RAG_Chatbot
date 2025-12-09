@@ -1,0 +1,22 @@
+[
+    {
+        "question": "Cara membuat KTP baru?",
+        "relevant_docs": ["diskominfo_009"],
+        "expected_keywords": ["KTP-el", "17 tahun", "KK", "F-1.02"]
+    },
+    {
+        "question": "Syarat membuat Kartu Keluarga?",
+        "relevant_docs": ["diskominfo_008", "diskominfo_006"],
+        "expected_keywords": ["KK", "KTP-el", "surat keterangan", "kepolisian"]
+    },
+    {
+        "question": "Persyaratan pencatatan biodata WNI?",
+        "relevant_docs": ["diskominfo_001", "diskominfo_002"],
+        "expected_keywords": ["WNI", "biodata", "surat pengantar", "RT", "RW"]
+    },
+    {
+        "question": "Bagaimana cara pisah KK?",
+        "relevant_docs": ["diskominfo_006"],
+        "expected_keywords": ["pisah KK", "alamat", "17 tahun", "kawin"]
+    }
+]
